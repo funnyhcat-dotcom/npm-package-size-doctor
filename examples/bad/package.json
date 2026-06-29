@@ -1,0 +1,7 @@
+{
+  "name": "bad-heavy-package",
+  "version": "1.0.0",
+  "main": "missing.js",
+  "bin": { "bad-heavy-package": "missing-bin.js" },
+  "license": "MIT"
+}

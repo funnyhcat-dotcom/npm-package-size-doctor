@@ -1,0 +1,6 @@
+.env
+coverage
+screenshots
+videos
+playwright-report
+.nyc_output

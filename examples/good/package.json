@@ -1,0 +1,11 @@
+{
+  "name": "good-small-package",
+  "version": "1.0.0",
+  "description": "A clean package example.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "good-small-package": "bin/good.js" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "npm-package-size-doctor",
+  "version": "0.1.0",
+  "description": "Audit npm packages before publish for package size, files allowlists, accidental secrets, test fixtures, coverage, screenshots, source maps, and packed tarball hygiene.",
+  "type": "module",
+  "bin": { "npm-package-size-doctor": "./bin/npm-package-size-doctor.js" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/npm-package-size-doctor.js examples/good --profile strict --fail-on-warning && sh -c 'node bin/npm-package-size-doctor.js examples/bad --fail-on-error >/tmp/npm-package-size-bad.txt; test $? -eq 1'"
+  },
+  "keywords": ["npm", "package", "size", "publish", "tarball", "security", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "examples", "docs", "README.md", "LICENSE"]
+}
